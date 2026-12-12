@@ -1,0 +1,8 @@
+.venv/
+models/
+raw/
+data/
+__pycache__/
+*.pyc
+nohup.out
+results/dl.log

@@ -1,0 +1,85 @@
+{
+ "n_valid": 5,
+ "n_total": 20,
+ "valid": [
+  "red_blue_00",
+  "red_blue_01",
+  "red_blue_02",
+  "red_blue_03",
+  "red_blue_04"
+ ],
+ "conds": {
+  "A0 full history": {
+   "n": 2,
+   "H_mean": 0.8436137644844024,
+   "ci95": [
+    0.6872275289688048,
+    1.0
+   ],
+   "per_seq": [
+    0.687,
+    1.0
+   ],
+   "p_wilcoxon_gt0": 0.25,
+   "p_signflip": 0.2473505298940212
+  },
+  "A1 images only": {
+   "n": 1,
+   "H_mean": 0.5939732041988187,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "per_seq": [
+    0.594
+   ],
+   "p_wilcoxon_gt0": 0.5,
+   "p_signflip": 0.5022995400919816
+  },
+  "A2 answers only": {
+   "n": 2,
+   "H_mean": 0.18079269017811767,
+   "ci95": [
+    0.1255714477366462,
+    0.23601393261958914
+   ],
+   "per_seq": [
+    0.236,
+    0.126
+   ],
+   "p_wilcoxon_gt0": 0.25,
+   "p_signflip": 0.2473505298940212
+  },
+  "A3 flipped answers": {
+   "n": 1,
+   "H_mean": -0.5770710629779063,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "per_seq": [
+    -0.577
+   ],
+   "p_wilcoxon_gt0": 1.0,
+   "p_signflip": 1.0
+  },
+  "AnchorGuard (full history)": {
+   "n": 1,
+   "H_mean": 0.6762822741325807,
+   "ci95": [
+    NaN,
+    NaN
+   ],
+   "per_seq": [
+    0.676
+   ],
+   "p_wilcoxon_gt0": 0.5,
+   "p_signflip": 0.5022995400919816
+  }
+ },
+ "shapley": {
+  "phi_vis": 0.6283971392525518,
+  "phi_txt": 0.21521662523185067,
+  "VMS": 0.7448872525647016
+ }
+}

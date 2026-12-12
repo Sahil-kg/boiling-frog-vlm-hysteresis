@@ -1,0 +1,19 @@
+{
+ "n_valid": 12,
+ "n_total": 12,
+ "valid": [
+  "cat_dog_00",
+  "cat_dog_01",
+  "cat_dog_02",
+  "cat_dog_03",
+  "cat_dog_04",
+  "cat_dog_05",
+  "cat_dog_06",
+  "cat_dog_07",
+  "cat_dog_08",
+  "cat_dog_09",
+  "cat_dog_10",
+  "cat_dog_11"
+ ],
+ "conds": {}
+}
