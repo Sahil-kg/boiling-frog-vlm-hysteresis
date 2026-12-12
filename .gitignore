@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 nohup.out
 results/dl.log
+dist/
+*.docx
