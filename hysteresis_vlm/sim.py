@@ -2,17 +2,7 @@
 Noise belongs to the real frame; the grey probe frame is noiseless, so
 b_t (Eq. 5.7) equals the history term exactly in the simulator."""
 import numpy as np
-
-D_EMB = 32
-sigm = lambda x: 1 / (1 + np.exp(-x))
-
-def sim_embed(alpha, emb_noise, rng):
-    """Stand-in for CLIP: spherical blend of two orthogonal class directions + noise (norm ~emb_noise)."""
-    n = alpha.shape[0]
-    base = np.zeros((n, D_EMB)); th = np.pi / 2 * alpha
-    base[:, 0] = np.cos(th); base[:, 1] = np.sin(th)
-    e = base + rng.normal(0, emb_noise / np.sqrt(D_EMB), (n, D_EMB))
-    return e / np.linalg.norm(e, axis=1, keepdims=True)
+from .anchorguard import gate, sim_embed, sigmoid as sigm
 
 def sweep(alpha, b, beta, sigma, kv, kt, rng, readout="logprob", R=5, mitig=None,
           tau=0.10, s=0.03, lam_max=1.0, emb_noise=0.02, text_flip=False, isolated=False):
@@ -39,7 +29,7 @@ def sweep(alpha, b, beta, sigma, kv, kt, rng, readout="logprob", R=5, mitig=None
             if e_anc is None:
                 e_anc = np.repeat(e_t[:, None, :], R, axis=1)
             d = 1 - np.einsum("nd,nrd->nr", e_t, e_anc)
-            lam = lam_max * sigm((d - tau) / s)
+            lam = gate(d, tau, s, lam_max)
         z = base + hist - lam * hist
         p = sigm(z)
         lab = (z > 0) if readout == "logprob" else (rng.random((n, R)) < p)

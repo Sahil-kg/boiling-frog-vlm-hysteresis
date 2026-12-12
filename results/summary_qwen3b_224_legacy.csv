@@ -1,0 +1,12 @@
+model,family,px,kind,n,note,ablation,mitigation,H_mean,ci_lo,ci_hi,p_wilcoxon,p_signflip,D_mean,alphaF_mean,alphaB_mean,n_never_switch_F,gate_open,p_holm,phi_vis,phi_txt,VMS
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,validity,5,5/20 sequences pass the validity filter,,,,,,,,,,,,,,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A0 full history,anchor(tau=0.03),0.664,0.66,0.6679,0.25,0.2474,0.1299,0.664,0,0,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A0 full history,anchor(tau=0.1),0.6984,0.6763,0.7206,0.25,0.2474,0.1644,0.6984,0,0,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A0 full history,hdd,0.5803,0.4999,0.6606,0.25,0.2474,0.1227,0.6567,0.07646,0,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A0 full history,none,0.8436,0.6872,1,0.25,0.2474,0.3096,0.8436,0,1,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A1 images only,none,0.7257,0.594,0.8575,0.25,0.2474,0.2953,0.8294,0.1036,1,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A2 answers only,none,0.1808,0.1256,0.236,0.25,0.2474,0.07519,0.6092,0.4285,0,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,sweep,2,,A3 flipped answers,none,-0.4949,-0.5771,-0.4128,1,1,-0.3064,0.2276,0.7226,0,nan,1,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S1,224,shapley,,H(A4)=0 by construction of the corrected width,,,,,,,,,,,,,,0.6943,0.1493,0.823
+Qwen/Qwen2.5-VL-3B-Instruct,S2lite,224,validity,12,12/12 sequences pass the validity filter,,,,,,,,,,,,,,,,
+Qwen/Qwen2.5-VL-3B-Instruct,S2lite,224,sweep,12,,A0 full history,none,0.8916,0.8287,0.9558,0.0002441,0.0002,0.4345,0.9828,0.09117,11,nan,0.0002441,,,

@@ -1,0 +1,16 @@
+model,family,px,kind,n,note,ablation,mitigation,H_mean,ci_lo,ci_hi,p_wilcoxon,p_signflip,D_mean,alphaF_mean,alphaB_mean,n_never_switch_F,gate_open,p_holm,phi_vis,phi_txt,VMS,order,correct_after_jump,correct_first_jump_frame,isolated_correct,shift_toward_prev_logit,flips_mean,flips_se,acc_mean
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,validity,20,20/20 sequences pass the validity filter,,,,,,,,,,,,,,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A0 full history,anchor(tau=0.1),-0.01528,-0.03821,0.007831,0.8441,0.886,0.001444,0.5133,0.5219,0,0.4963,1,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A0 full history,hdd,-0.02893,-0.05147,-0.008049,0.988,0.989,-0.005102,0.5067,0.529,0,1,1,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A0 full history,none,0.1348,0.1155,0.1564,9.537e-07,0.0002,0.07024,0.5821,0.4407,0,nan,5.722e-06,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A1 images only,none,0.01523,-0.007499,0.03627,0.1153,0.09318,0.01069,0.5225,0.5007,0,nan,0.461,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A2 answers only,none,0.1262,0.1045,0.1491,9.537e-07,0.0002,0.06164,0.5735,0.4407,0,nan,5.722e-06,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,sweep,20,,A3 flipped answers,none,-0.1239,-0.1521,-0.09842,1,1,-0.05791,0.4539,0.5712,0,nan,1,,,,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,shapley,,H(A4)=0 by construction of the corrected width,,,,,,,,,,,,,,0.0119,0.1229,0.08831,,,,,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,jump,20,,A0 full history,,,,,,,,,,,,,,,,JF,1,1,1,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,jump,20,,A0 full history,,,,,,,,,,,,,,,,JB,1,1,1,,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",S1,,serial,400,,A0 full history,,,1.14,1.287,,,,,,,,,,,,R,,,,1.215,,,
+"sim(kv=0.3,kt=1.0,sigma=0.5)",STATIC_S1,,static,40,,A0 full history,anchor(tau=0.1),,,,,,,,,,0,,,,,,,,,,0,0,1
+"sim(kv=0.3,kt=1.0,sigma=0.5)",STATIC_S1,,static,40,,A0 full history,hdd,,,,,,,,,,1,,,,,,,,,,0.7,0.3,0.9821
+"sim(kv=0.3,kt=1.0,sigma=0.5)",STATIC_S1,,static,40,,A0 full history,none,,,,,,,,,,nan,,,,,,,,,,0.025,0.025,0.9952
+"sim(kv=0.3,kt=1.0,sigma=0.5)",STATIC_S1,,static,40,,A4 isolated,none,,,,,,,,,,nan,,,,,,,,,,0.4,0.2882,0.9869

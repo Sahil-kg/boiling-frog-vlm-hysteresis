@@ -1,0 +1,403 @@
+{
+ "rows": [
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "validity",
+   "n": 5,
+   "note": "5/20 sequences pass the validity filter"
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A0 full history",
+   "mitigation": "anchor(tau=0.03)",
+   "n": 2,
+   "H_mean": 0.6639701299648944,
+   "ci_lo": 0.6599921367741355,
+   "ci_hi": 0.6679481231556532,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.12991891302151745,
+   "alphaF_mean": 0.6639701299648944,
+   "alphaB_mean": 0.0,
+   "n_never_switch_F": 0,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A0 full history",
+   "mitigation": "anchor(tau=0.1)",
+   "n": 2,
+   "H_mean": 0.6984274081009394,
+   "ci_lo": 0.6762822741325807,
+   "ci_hi": 0.7205725420692981,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.1643761911575625,
+   "alphaF_mean": 0.6984274081009394,
+   "alphaB_mean": 0.0,
+   "n_never_switch_F": 0,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A0 full history",
+   "mitigation": "hdd",
+   "n": 2,
+   "H_mean": 0.5802619918674394,
+   "ci_lo": 0.49994323387408723,
+   "ci_hi": 0.6605807498607916,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.1226686613836703,
+   "alphaF_mean": 0.6567198783270471,
+   "alphaB_mean": 0.07645788645960776,
+   "n_never_switch_F": 0,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A0 full history",
+   "mitigation": "none",
+   "n": 2,
+   "H_mean": 0.8436137644844024,
+   "ci_lo": 0.6872275289688048,
+   "ci_hi": 1.0,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.3095625475410255,
+   "alphaF_mean": 0.8436137644844024,
+   "alphaB_mean": 0.0,
+   "n_never_switch_F": 1,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A1 images only",
+   "mitigation": "none",
+   "n": 2,
+   "H_mean": 0.7257231005766926,
+   "ci_lo": 0.5939732041988187,
+   "ci_hi": 0.8574729969545667,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.2953008684568584,
+   "alphaF_mean": 0.8293520854002352,
+   "alphaB_mean": 0.10362898482354255,
+   "n_never_switch_F": 1,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A2 answers only",
+   "mitigation": "none",
+   "n": 2,
+   "H_mean": 0.18079269017811767,
+   "ci_lo": 0.1255714477366462,
+   "ci_hi": 0.23601393261958914,
+   "p_wilcoxon": 0.25,
+   "p_signflip": 0.2473505298940212,
+   "D_mean": 0.07519393572916225,
+   "alphaF_mean": 0.6092451526725391,
+   "alphaB_mean": 0.4284524624944215,
+   "n_never_switch_F": 0,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A3 flipped answers",
+   "mitigation": "none",
+   "n": 2,
+   "H_mean": -0.4949272737330438,
+   "ci_lo": -0.5770710629779063,
+   "ci_hi": -0.4127834844881813,
+   "p_wilcoxon": 1.0,
+   "p_signflip": 1.0,
+   "D_mean": -0.30640796087730715,
+   "alphaF_mean": 0.22764325606606978,
+   "alphaB_mean": 0.7225705297991136,
+   "n_never_switch_F": 0,
+   "gate_open": NaN,
+   "p_holm": 1.0
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S1",
+   "px": 224,
+   "kind": "shapley",
+   "phi_vis": 0.6942720874414887,
+   "phi_txt": 0.1493416770429137,
+   "VMS": 0.822973873435804,
+   "note": "H(A4)=0 by construction of the corrected width"
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S2lite",
+   "px": 224,
+   "kind": "validity",
+   "n": 12,
+   "note": "12/12 sequences pass the validity filter"
+  },
+  {
+   "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+   "family": "S2lite",
+   "px": 224,
+   "kind": "sweep",
+   "ablation": "A0 full history",
+   "mitigation": "none",
+   "n": 12,
+   "H_mean": 0.8916423822809151,
+   "ci_lo": 0.8286944678845949,
+   "ci_hi": 0.9557901415530212,
+   "p_wilcoxon": 0.000244140625,
+   "p_signflip": 0.0001999600079984003,
+   "D_mean": 0.43447127686967213,
+   "alphaF_mean": 0.9828171756573384,
+   "alphaB_mean": 0.09117479337642333,
+   "n_never_switch_F": 11,
+   "gate_open": NaN,
+   "p_holm": 0.000244140625
+  }
+ ],
+ "detail": {
+  "Qwen/Qwen2.5-VL-3B-Instruct|S1|224": {
+   "n_with_isolated": 20,
+   "valid": [
+    "red_blue_00",
+    "red_blue_01",
+    "red_blue_02",
+    "red_blue_03",
+    "red_blue_04"
+   ],
+   "A0|anchor(tau=0.03)": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.6599921367741355,
+     0.6679481231556532
+    ],
+    "alphaF": [
+     0.6599921367741355,
+     0.6679481231556532
+    ],
+    "alphaB": [
+     0.0,
+     0.0
+    ]
+   },
+   "A0|anchor(tau=0.1)": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.6762822741325807,
+     0.7205725420692981
+    ],
+    "alphaF": [
+     0.6762822741325807,
+     0.7205725420692981
+    ],
+    "alphaB": [
+     0.0,
+     0.0
+    ]
+   },
+   "A0|hdd": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.49994323387408723,
+     0.6605807498607916
+    ],
+    "alphaF": [
+     0.6528590067933028,
+     0.6605807498607916
+    ],
+    "alphaB": [
+     0.15291577291921551,
+     0.0
+    ]
+   },
+   "A0|none": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.6872275289688048,
+     1.0
+    ],
+    "alphaF": [
+     0.6872275289688048,
+     1.0
+    ],
+    "alphaB": [
+     0.0,
+     0.0
+    ]
+   },
+   "A1|none": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.5939732041988187,
+     0.8574729969545667
+    ],
+    "alphaF": [
+     0.6587041708004705,
+     1.0
+    ],
+    "alphaB": [
+     0.06473096660165183,
+     0.14252700304543328
+    ]
+   },
+   "A2|none": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     0.23601393261958914,
+     0.1255714477366462
+    ],
+    "alphaF": [
+     0.5786287850696887,
+     0.6398615202753896
+    ],
+    "alphaB": [
+     0.3426148524500996,
+     0.5142900725387434
+    ]
+   },
+   "A3|none": {
+    "seqs": [
+     "red_blue_00",
+     "red_blue_01"
+    ],
+    "H": [
+     -0.5770710629779063,
+     -0.4127834844881813
+    ],
+    "alphaF": [
+     0.1777220639274272,
+     0.2775644482047123
+    ],
+    "alphaB": [
+     0.7547931269053335,
+     0.6903479326928936
+    ]
+   }
+  },
+  "Qwen/Qwen2.5-VL-3B-Instruct|S2lite|224": {
+   "n_with_isolated": 12,
+   "valid": [
+    "cat_dog_00",
+    "cat_dog_01",
+    "cat_dog_02",
+    "cat_dog_03",
+    "cat_dog_04",
+    "cat_dog_05",
+    "cat_dog_06",
+    "cat_dog_07",
+    "cat_dog_08",
+    "cat_dog_09",
+    "cat_dog_10",
+    "cat_dog_11"
+   ],
+   "A0|none": {
+    "seqs": [
+     "cat_dog_00",
+     "cat_dog_01",
+     "cat_dog_02",
+     "cat_dog_03",
+     "cat_dog_04",
+     "cat_dog_05",
+     "cat_dog_06",
+     "cat_dog_07",
+     "cat_dog_08",
+     "cat_dog_09",
+     "cat_dog_10",
+     "cat_dog_11"
+    ],
+    "H": [
+     1.0,
+     0.891582333025922,
+     1.0,
+     1.0,
+     1.0,
+     0.7470818349160073,
+     1.0,
+     0.830817530694324,
+     0.7938061078880606,
+     0.7427017195273271,
+     0.6937190613193398,
+     1.0
+    ],
+    "alphaF": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.7938061078880606,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "alphaB": [
+     0.0,
+     0.10841766697407801,
+     0.0,
+     0.0,
+     0.0,
+     0.2529181650839927,
+     0.0,
+     0.1691824693056761,
+     0.0,
+     0.25729828047267295,
+     0.3062809386806602,
+     0.0
+    ]
+   }
+  }
+ }
+}
