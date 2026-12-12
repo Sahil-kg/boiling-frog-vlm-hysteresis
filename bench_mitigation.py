@@ -2,7 +2,8 @@
 Writes results/sim_mitigation.json."""
 import os, sys, json, time; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
-from hysteresis_vlm import sim, metrics as M
+from hysteresis_vlm import sim, metrics as M, plotstyle as PS
+PS.apply()
 os.makedirs("results", exist_ok=True); os.makedirs("figures", exist_ok=True)
 out = {}
 t0 = time.time()
@@ -25,11 +26,19 @@ for seed in range(10):
         agg[m]["flips"].append(fl.mean()); agg[m]["acc"].append(ac.mean())
 t62 = {m: {k: (float(np.mean(v)), float(np.std(v, ddof=1) / np.sqrt(len(v)))) for k, v in d.items()} for m, d in agg.items()}
 out["table62"] = t62
-fig = plt.figure(figsize=(6, 4.5))
+STY = {"Full history (baseline)": (PS.GREY, "o", (8, 6)), "No history": (PS.ORANGE, "D", (8, 6)),
+       "Answer-free memory": (PS.BLUE, "^", (8, 6)), "HDD, always on (lam=1)": ("#555555", "s", (8, -14)),
+       "AnchorGuard + answer-free": (PS.GREEN, "v", (8, -14)), "AnchorGuard (proposed)": (PS.GREEN, "*", (10, -4))}
+NICE = {"HDD, always on (lam=1)": "HDD, fixed λ = 1"}
+fig = plt.figure(figsize=(7.2, 4.4))
 for m, d in t62.items():
-    plt.scatter(d["H"][0], d["flips"][0], s=70); plt.annotate(m, (d["H"][0], d["flips"][0]), fontsize=7, xytext=(4, 4), textcoords="offset points")
-plt.xlabel("Hysteresis width on morph sequences (lower better)"); plt.ylabel("Label flips per static sequence (lower better)")
-plt.title("Mitigation trade-off, simulated observer (not VLM data)", fontsize=9); plt.tight_layout(); plt.savefig("figures/fig63_tradeoff.png", dpi=150); plt.close()
+    c, mk, off = STY[m]
+    plt.errorbar(d["H"][0], d["flips"][0], xerr=d["H"][1], yerr=d["flips"][1], color=c, marker=mk,
+                 ms=15 if mk == "*" else 10, capsize=2, ls="none")
+    plt.annotate(NICE.get(m, m), (d["H"][0], d["flips"][0]), fontsize=10, xytext=off, textcoords="offset points")
+plt.xlabel("Hysteresis width on morph sequences  (lower is better)"); plt.ylabel("Label flips per static sequence\n(lower is better)")
+plt.xlim(-0.01, 0.25)
+plt.title("Mitigation trade-off, simulated observer (not VLM data)", fontsize=11); plt.tight_layout(); plt.savefig("figures/fig63_tradeoff.png"); plt.close()
 print("6.2 done", time.time() - t0, flush=True)
 
 json.dump(out, open("results/sim_mitigation.json", "w"), indent=1, default=float)
